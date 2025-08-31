@@ -1,0 +1,80 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+/* Header Text Styling */
+.header-text {
+    color: maroon;
+    font-size: 40px;
+    margin-left: 20px; /* Adds space from the left */
+}
+
+/* Navigation Bar Container */
+.nav {
+    display: flex; /* Flexbox to align items */
+    justify-content: space-between; /* Aligns h1 to the left, nav links to the right */
+    align-items: center; /* Vertically center align */
+    padding: 20px;
+    border-radius: 10px; /* Slightly round corners for smoother look */
+    width: 100%;
+}
+
+/* Navigation Items */
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+nav li {
+    height: 30px;
+}
+
+/* Navigation Links */
+nav a {
+    padding: 10px 30px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    color: black;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+/* Navigation Links Hover Effect */
+nav a:hover {
+    color: maroon;
+}
+
+#tables {
+    width: 70%;   /* Adjusted width of the table */
+    height: 20%;  /* Height percentage */
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+}
+
+body {
+    height: 100%;
+}
+#view i, #edit i, #delete i {
+    font-size: 20px;   /* Adjust this value to increase/decrease icon size */
+    color: black;      /* Change the icon color to black */
+}
+
+#view:hover i, #edit:hover i, #delete:hover i {
+    color: grey;       /* Optionally, change the color on hover */
+}
+
+
+
+
+

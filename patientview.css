@@ -1,0 +1,61 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    background-color: #f0f0f0;
+}
+.container-content {
+    max-width: 60%;  /* Increase max width */
+    width: 100%;        /* Ensure it uses full width available */
+    padding: 28px;
+    margin: 0 28px;
+    box-shadow: 5px 5px 20px 20px #ABB2B9;
+    background-color: #fff; /* Add background color */
+}
+h2,.header-text {
+    color: maroon;
+    text-align: center;
+    padding-top: 20px;
+    font-weight: bold;
+}
+
+.content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 20px 0;
+}
+
+.text-box {
+    font-weight: 500;
+    display: flex;
+    flex-direction: column;
+    width: 48%;  /* Adjust width for side-by-side display */
+    padding-bottom: 5px;
+}
+.text-box.full-width {
+    width: 100%; /* Full width for the "Notes" section */
+}
+.text-box.full-width p {
+    min-height: 50px; /* Ensure a larger height for "Notes" */
+}
+.text-box h3 {
+    margin-bottom: 5px;
+    color: maroon;
+}
+.text-box p {
+    color: #2f4f4f;
+    background-color: #f9f9f9; /* Light background for better readability */
+    padding: 10px; /* Padding inside the paragraph */
+}
